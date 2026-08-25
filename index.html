@@ -4,31 +4,77 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Flow Diagram — animated diagrams for Confluence</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
-  body{margin:0;background:#161616;color:#ededed;font:16px/1.65 "Segoe UI",system-ui,sans-serif;
-       min-height:100vh;display:flex;align-items:center;justify-content:center;}
-  main{max-width:640px;padding:48px 24px;text-align:center;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:#161616;color:#ededed;font:16px/1.65 "Segoe UI",system-ui,sans-serif;}
+  main{max-width:760px;margin:0 auto;padding:56px 24px 80px;}
   h1{font-family:Georgia,serif;font-weight:normal;font-size:44px;margin:0 0 8px;}
   h1 b{color:#4a86d8;font-weight:normal;}
-  p{color:#c9c9c9;font-size:19px;}
-  .links{margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
-  a{color:#4a86d8;text-decoration:none;border:1px solid #2e3134;border-radius:8px;
-    padding:10px 18px;background:#1b1d1f;}
-  a:hover{border-color:#4a86d8;}
-  .vendor{margin-top:34px;color:#8f8f8f;font-size:14px;}
+  h2{font-size:22px;margin:44px 0 12px;color:#d08b5b;font-weight:600;}
+  h3{font-size:17px;margin:24px 0 8px;font-weight:600;}
+  p{color:#c9c9c9;}
+  .lead{font-size:19px;}
+  ul,ol{color:#c9c9c9;padding-left:24px;}
+  li{margin-bottom:6px;}
+  kbd{background:#222527;border:1px solid #2e3134;border-radius:4px;padding:0 5px;font-size:13px;}
+  code{background:#222527;border-radius:4px;padding:1px 6px;font-size:14px;}
+  .links{margin-top:24px;display:flex;gap:14px;flex-wrap:wrap;}
+  a{color:#4a86d8;}
+  .links a{text-decoration:none;border:1px solid #2e3134;border-radius:8px;padding:10px 18px;background:#1b1d1f;}
+  .links a:hover{border-color:#4a86d8;}
+  .vendor{margin-top:44px;color:#8f8f8f;font-size:14px;border-top:1px solid #2e3134;padding-top:20px;}
   .vendor span{color:#d08b5b;}
 </style>
 </head>
 <body>
 <main>
   <h1>diagram<b>flow</b></h1>
-  <p>Animated architecture &amp; flow diagrams that live inside your
+  <p class="lead">Animated architecture &amp; flow diagrams that live inside your
   Confluence pages — draw, save, and watch the data flow.</p>
   <div class="links">
     <a href="privacy.html">Privacy policy</a>
     <a href="https://github.com/almakitcl-creator/flow-diagram/issues">Support</a>
   </div>
-  <p class="vendor">by <span>Almakit</span></p>
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>Install <b>Flow Diagram</b> on your Confluence Cloud site (from the Atlassian Marketplace listing).</li>
+    <li>In any page, type <kbd>/</kbd> and insert the <b>Flow Diagram</b> macro.</li>
+    <li>The built-in editor opens. Draw your diagram, or import an existing one, then press <b>💾 Save to page</b>.</li>
+  </ol>
+
+  <h2>Editing diagrams</h2>
+  <p>The full editor opens whenever you insert the macro, or later via
+  <i>edit page → click the macro → pencil (Edit) icon</i>. Only people who can
+  edit the page can edit the diagram — readers always get a read-only view.</p>
+  <ul>
+    <li><b>Draw</b>: shapes (box, database, diamond, circle, hexagon, text), images, and a library of dev &amp; cloud icons (Kubernetes, Docker, databases, languages and more).</li>
+    <li><b>Connect</b>: straight or curved routes, arrows on either end, dashed lines, labels, and per-connector flow animation.</li>
+    <li><b>Organize</b>: multi-page documents (tabs), three canvas themes (dark, cream, white), undo/redo, copy/paste.</li>
+    <li><b>Import / export JSON</b>: load a <code>.flow-diagram.json</code> file via ⚙ → <i>Load JSON</i>, or edit the document as text with the <code>{ } JSON</code> button. The format is shared with the Flow Diagram VS Code extension, which also exports GIF, PNG, JPG, SVG and draw.io.</li>
+    <li><b>Animated or static</b>: the <i>On the page</i> selector controls whether the page shows the live animation or a still picture.</li>
+  </ul>
+
+  <h2>Viewing on the page</h2>
+  <ul>
+    <li><b>Pan</b>: drag anywhere, or scroll with the mouse wheel / trackpad.</li>
+    <li><b>Zoom</b>: <kbd>Ctrl</kbd>+wheel, the − / + control, or <kbd>Ctrl</kbd>+<kbd>0</kbd> to reset.</li>
+    <li><b>Recenter</b>: the ⌖ button or double-click.</li>
+    <li><b>Pages</b>: if the diagram has several pages, tabs appear under the canvas.</li>
+  </ul>
+
+  <h2>Your data</h2>
+  <p>Diagrams are stored as JSON in the macro configuration of your Confluence
+  page. The app has no backend, no analytics, and makes no external requests —
+  nothing leaves your Atlassian site. See the
+  <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Support</h2>
+  <p>Questions or issues? <a href="https://github.com/almakitcl-creator/flow-diagram/issues">Open an issue</a>
+  and we'll get back to you.</p>
+
+  <p class="vendor">Flow Diagram · by <span>Almakit</span></p>
 </main>
 </body>
 </html>
